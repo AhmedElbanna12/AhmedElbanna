@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 
 <p align="center">
 <a href="https://www.linkedin.com/in/ahmed-m-el-banna-10268b200/" target="_blank" rel="noopener noreferrer">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello%20👋;I%20am%20Mohamed%20Tarek%20Salah;Software%20Engineer%20%7C%20.NET%20Developer;Full%20Stack%20Web%20Developer;Always%20Learning%20New%20Things&font=Bold%20Code&center=true&color=30F050&pause=2000" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello%20👋;I%20am%20Ahmed%20Mahmoud%El-Banna;Software%20Engineer%20%7C%20.NET%20Developer;Full%20Stack%20Web%20Developer;Always%20Learning%20New%20Things&font=Bold%20Code&center=true&color=30F050&pause=2000" alt="Typing SVG"/>
 </a>
   <br><br>
  
